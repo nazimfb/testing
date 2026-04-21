@@ -1,4 +1,5 @@
 package budaqli.generics.learning;
 
-public class Apple {
+public class Apple extends Fruit{
+    String taste = "Apple";
 }
