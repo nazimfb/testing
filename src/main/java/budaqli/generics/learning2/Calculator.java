@@ -1,14 +1,18 @@
 package budaqli.generics.learning2;
 
 public class Calculator <T extends Number> {
-    public T add(T a, T b) {
-        return (T) (a.doubleValue() + b.doubleValue());
+    public double add(T a, T b) {
+        String s1 = String.valueOf(a);
+        String s2 = String.valueOf(b);
+//        return (T) Double.valueOf(a.doubleValue() + b.doubleValue());
+        return a.doubleValue() + b.doubleValue();
     }
 
     public static void main(String[] args) {
         int a = 5;
         int b = 3;
-        Calculator<Number> calculator = new Calculator<Number>();
-        System.out.println(calculator.add(a,b));
+        Calculator<Integer> calculator = new Calculator<>();
+
+        System.out.println((int) calculator.add(a, b));
     }
 }
